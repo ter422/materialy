@@ -29,3 +29,8 @@ print(je_zima)         # False – 5 stupňů, ještě nemrzne
 vek = 20            # do proměnné vek uložíme 20
 print(vek == 20)    # True   ptáme se, jestli je v ní 20
 print(vek == 18)    # False
+
+
+vek = 20
+print(vek = 18)
+print(vek = 20)

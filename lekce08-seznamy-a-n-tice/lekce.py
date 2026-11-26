@@ -1,0 +1,1 @@
+barvy = ["modra", "zluta"]

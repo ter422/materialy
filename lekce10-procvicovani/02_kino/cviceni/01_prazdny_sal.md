@@ -23,3 +23,8 @@ třeba `vytvor_sal(3, 2)`.
 
 - [ ] `vytvor_sal(2, 3)` vypíše dvě řady po třech `None`
 - [ ] `vytvor_sal(3, 2)` vypíše tři řady po dvou `None`
+
+print(vytvor_sal(2, 3))  
+
+vytvor_sal
+print(vytvor_sal)

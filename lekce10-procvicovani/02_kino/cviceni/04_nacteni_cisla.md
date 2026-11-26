@@ -40,3 +40,4 @@ print(f"Vybrala sis řadu {rada}, místo {misto}.")
 - [ ] číslo mimo rozsah, text i prázdná odpověď vedou na novou otázku
 - [ ] mezery okolo čísla nevadí
 - [ ] funkce vrací číslo, ne text
+
