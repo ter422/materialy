@@ -5,6 +5,9 @@
 #    jestli je cena menší nebo rovna 50.
 
 
-cena = 65
+Cena = 65
+print(cena <= 50)   
+
+cena = 20
 print(cena <= 50)   
 
